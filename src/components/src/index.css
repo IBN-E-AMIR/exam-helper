@@ -1,0 +1,45 @@
+﻿@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/noto-nastaliq-urdu/400.css';
+@import '@fontsource/noto-nastaliq-urdu/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html[dir='rtl'] body {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  line-height: 2.15;
+  letter-spacing: 0 !important;
+}
+
+html[dir='rtl'] * {
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.perspective-stage {
+  perspective: 1100px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.pop-3d {
+  transform: translateZ(24px);
+}
+
+@keyframes float3d {
+  0%, 100% {
+    transform: translateY(0px) rotateX(4deg) rotateY(-6deg);
+  }
+  50% {
+    transform: translateY(-7px) rotateX(-4deg) rotateY(6deg);
+  }
+}
+
+.animate-float-3d {
+  animation: float3d 5s ease-in-out infinite;
+}
